@@ -1,0 +1,317 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8f0;
+    color: #444;
+}
+
+header {
+    background: #ffb6c1;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: #713b50;
+    font-size: 36px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+nav {
+    background: #9acb9a;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #294d35;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Home Page */
+
+.welcome {
+    background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("images/pets-hero.jpg") center/cover no-repeat;
+    text-align: center;
+    padding: 130px 20px;
+    min-height: 500px;
+}
+
+.welcome h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.welcome p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+    color: white;
+    font-size: 17px;
+}
+
+.shop-button, button {
+    display: inline-block;
+    background: #f28ba8;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.shop-button:hover, button:hover {
+    background: #d66b85;
+}
+
+/* Services */
+
+.services-preview {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.services-preview h2, .page h2 {
+    color: #d66b85;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #0000001a;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px #00000026;
+}
+
+.service-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: #d66b85;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    line-height: 1.6;
+}
+
+/* General Pages */
+
+.page {
+    text-align: center;
+    padding: 60px 20px;
+    min-height: 450px;
+}
+
+.page p {
+    line-height: 1.8;
+    margin: 15px auto;
+    max-width: 700px;
+}
+
+/* About Page */
+
+.about-page {
+    background:
+        linear-gradient(rgba(255,248,240,.25), rgba(255,248,240,.25)),
+        url("images/about.jpg") center/cover no-repeat;
+    background-attachment: fixed;
+    padding: 60px 20px;
+    min-height: 650px;
+}
+
+.about-page h2 {
+    color: #d66b85;
+    margin-bottom: 35px;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255,255,255,.75);
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #0000001a;
+}
+
+.about-content h3 {
+    color: #d66b85;
+    margin: 20px 0 10px;
+    font-size: 22px;
+}
+
+.about-content p {
+    line-height: 1.8;
+    margin: 15px auto;
+}
+
+/* Gallery */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Contact */
+
+.contact-form {
+    background: white;
+    max-width: 400px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #0000001a;
+}
+
+.contact-form h3 {
+    color: #d66b85;
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: Arial;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Login */
+
+.login-box {
+    background: white;
+    max-width: 420px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #0000001a;
+}
+
+.login-box h2 {
+    color: #d66b85;
+    margin-bottom: 10px;
+}
+
+.login-box button {
+    width: 100%;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.login-box input:focus {
+    outline: 2px solid #f28ba8;
+    border-color: #f28ba8;
+}
+
+.switch-text {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.switch-text a {
+    color: #d66b85;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.switch-text a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+
+footer {
+    background: #9acb9a;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .welcome {
+        padding: 90px 15px;
+    }
+
+    .service-card {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .about-page {
+        background-attachment: scroll;
+    }
+
+    .about-content {
+        padding: 20px;
+    }
+}
